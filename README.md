@@ -1,16 +1,21 @@
-## Hi there 👋
+# Cybersecurity Engineer
 
-<!--
-**sameweller/sameweller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build and contribute to open source tools for network security, Linux hardening and web security. My focus is practical security: finding weak configurations, fixing them, and writing clear documentation so other people can do the same.
 
-Here are some ideas to get you started:
+## Focus areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Network security and traffic analysis
+- Linux server hardening and secure configuration
+- Web application security and WordPress security
+- DNS, SSL and Cloudflare security settings
+- Security automation with Python and Bash
+
+## What I do here
+
+- Contribute fixes and documentation to security and infrastructure projects
+- Build small, useful security tools and checklists
+- Study real incidents and turn the lessons into practical guides
+
+## Collaboration
+
+I work in English and collaborate with remote teams across US time zones. Open to open source collaboration on security tooling, hardening guides and infrastructure projects.
