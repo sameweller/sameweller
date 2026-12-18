@@ -23,6 +23,9 @@ I build and contribute to open source tools for network security, Linux hardenin
 
 - [linux-hardening-checklist](https://github.com/sameweller/linux-hardening-checklist) - a practical checklist for securing a fresh Linux server
 - [wordpress-security-checklist](https://github.com/sameweller/wordpress-security-checklist) - the checks I run to keep a WordPress site safe
+- [security-headers-checker](https://github.com/sameweller/security-headers-checker) - a Python tool that checks a site's security headers
+- [github-repo-audit](https://github.com/sameweller/github-repo-audit) - audit a GitHub account's public repositories with the GitHub API
+- [sameweller.github.io](https://sameweller.github.io) - my portfolio site
 
 ## What I do here
 
