@@ -33,3 +33,9 @@ I build and contribute to open source tools for network security, Linux hardenin
 ## Collaboration
 
 I work in English and collaborate with remote teams across US time zones. Open to open source collaboration on security tooling, hardening guides and infrastructure projects.
+
+## GitHub stats
+
+![Profile views](https://komarev.com/ghpvc/?username=sameweller&style=flat-square&color=38bdf8)
+![Followers](https://img.shields.io/github/followers/sameweller?style=flat-square&color=34d399)
+![Stars](https://img.shields.io/github/stars/sameweller?style=flat-square&color=f59e0b)
